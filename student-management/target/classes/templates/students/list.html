@@ -41,7 +41,8 @@
             <td th:text="${s.course}"></td>
             <td th:text="${s.age}"></td>
             <td class="text-center">
-              <a th:href="@{/students/{id}/edit(id=${s.id})}" class="btn btn-sm btn-warning me-1">
+              <a th:href="@{/students/{id}/edit(id=${s.id})}" class="btn btn-sm me-1"
+                 style="background-color: transparent; border: 1px solid black;">
                 <i class="bi bi-pencil-fill"></i> Edit
               </a>
               <a th:href="@{/students/{id}/delete(id=${s.id})}" class="btn btn-sm btn-danger"
