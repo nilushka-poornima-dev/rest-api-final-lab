@@ -45,7 +45,8 @@
                  style="background-color: transparent; border: 1px solid black;">
                 <i class="bi bi-pencil-fill"></i> Edit
               </a>
-              <a th:href="@{/students/{id}/delete(id=${s.id})}" class="btn btn-sm btn-danger"
+              <a th:href="@{/students/{id}/delete(id=${s.id})}" class="btn btn-sm"
+                 style="background-color: transparent; border: 1px solid black;"
                  onclick="return confirm('Delete this student?')">
                 <i class="bi bi-trash-fill"></i> Delete
               </a>
